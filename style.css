@@ -1,0 +1,120 @@
+body{
+    background: #090817;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+.logo {
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.logo span {
+  color: #F20B91;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 6%;
+  background: #211333;
+}
+nav {
+  display: flex;
+  gap: 25px;
+}
+h1 span{
+    color: #F20B91;
+}
+h1  {
+  color: #ffffff;
+}
+
+a {
+  color: #ffffff;          
+  text-decoration: none;   /* Retire le soulignement */
+}
+
+.program {
+    min-height: 35vh;
+    justify-content: center;
+    text-align: center;
+    padding: 20px 6%;
+    background: #211333;
+    background:
+    linear-gradient(rgba(5,0,15,.55),
+    rgba(5,0,15,.75)),
+    url("Fonddecran.png");
+    background-size: cover;
+    background-position: center;
+}
+/* Bouton */
+.btn {
+  display: inline-block;
+  background: #F20B91;
+  color: white;
+  padding: 15px 30px;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: .3s;
+}
+
+.btn:hover {
+  background: #A600FF;
+  transform: scale(1.05);
+}
+
+
+.liste_artistes {
+    padding: 60px 6%;
+    text-align: center;
+}
+
+.liste_artistes h2 {
+    margin-bottom: 35px;
+    font-size: 30px;
+}
+.artistes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.artistes img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 12px;
+    transition: .3s;
+}
+.artistes img:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 20px #F20B91;
+}
+
+.artiste {
+    background: #211333;
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: center;
+    transition: .3s;
+}
+
+.artiste img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    display: block;
+}
+
+.artiste h3 {
+    color: white;
+    padding: 15px;
+    font-size: 20px;
+}
+
+.artiste:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 20px #F20B91;
+}
+

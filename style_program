@@ -1,0 +1,73 @@
+body{
+    background: #090817;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 6%;
+  background: #211333;
+}
+nav {
+  display: flex;
+  gap: 25px;
+}
+h1 span{
+    color: #F20B91;
+}
+h1  {
+  color: #ffffff;
+}
+h2{
+  text-align: center;
+}
+
+a {
+  color: #ffffff;          
+  text-decoration: none;   /* Retire le soulignement */
+}
+.logo {
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.logo span {
+  color: #F20B91;
+}
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+th, td {
+  border: 1px solid #7916A8;
+  padding: 8px 12px;
+  text-align: left;
+}
+
+th {
+  background-color: #211333;
+}
+
+/* Bouton */
+.btn {
+  /* display: inline-block; */
+  background: #F20B91;
+  color: white;
+  /* padding: 15px 30px; */
+  
+  text-decoration: none;
+  transition: .3s; 
+}
+
+.btn:hover {
+  background: #A600FF;
+  transform: scale(1.05);
+}
+
+a {
+  color: #ffffff;          
+  text-decoration: none;   /* Retire le soulignement */
+}

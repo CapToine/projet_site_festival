@@ -17,7 +17,7 @@ header {
   justify-content: space-between;
   align-items: center;
   padding: 20px 6%;
-  background: #211333;
+  background: rgba(33, 19, 51, 0.9);
 }
 nav {
   display: flex;
@@ -42,8 +42,7 @@ a {
     padding: 20px 6%;
     background: #211333;
     background:
-    linear-gradient(rgba(5,0,15,.55),
-    rgba(5,0,15,.75)),
+    
     url("Fonddecran.png");
     background-size: cover;
     background-position: center;
@@ -118,3 +117,8 @@ a {
     box-shadow: 0 0 20px #F20B91;
 }
 
+.nav-link:hover,
+.nav-link.active {
+  color: #FF762D;
+  font-weight: 600;
+}

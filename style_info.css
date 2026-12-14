@@ -31,6 +31,33 @@ h1  {
   color: #ffffff;
 }
 
+h2 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 1.5rem;
+  letter-spacing: 1px;
+  border-bottom: 2px solid #F20B91;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+h3 {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #F20B91;
+  margin-bottom: 0.5rem;
+}
+
+/* --- Paragraphes --- */
+main p {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: #d4d4d4;
+  max-width: 750px;
+  margin-bottom: 1.5rem;
+}
+
 a {
   color: #ffffff;          
   text-decoration: none;   /* Retire le soulignement */

@@ -35,6 +35,13 @@ a {
   color: #ffffff;          
   text-decoration: none;   /* Retire le soulignement */
 }
+
+img {
+  width: 50px;
+  max-width: 100%;
+  height: auto;
+}
+
 .nav-link:hover,
   .nav-link.active {
     color: #FF762D;

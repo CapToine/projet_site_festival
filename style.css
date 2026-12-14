@@ -42,7 +42,7 @@ a {
     text-align: center;
     padding: 20px 6%;
     background: #211333;
-    background: url("Images/Fonddecran.png");
+    background-image: url("Images/Fonddecran.png");
     background-size: cover;
     background-position: center;
 }

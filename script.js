@@ -14,7 +14,7 @@ function majPrix() {// calcule et affiche le prix total
   const passComplet = document.getElementById('radio-complet');
   const passVIP = document.getElementById('radio-vip');
 
-  let prixPass = 0;
+  let prixPass = 89€;
 
   if (passDecouverte.checked) {
     prixPass = PRIX.decouverte;
